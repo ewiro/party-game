@@ -1,13 +1,13 @@
 # 派对游戏候选覆盖报告
 
-生成日期：2026-12-14
+生成日期：2026-12-21
 
 ## 汇总
 
 - 正式清单：74 款
-- 本次扫描去重后：366 款
-- 待核验：662 款
-- 本次新发现待核验：29 款
+- 本次扫描去重后：369 款
+- 待核验：674 款
+- 本次新发现待核验：12 款
 - 已排除：0 款
 - 已收录且被发现流程覆盖：45 款
 
@@ -15,17 +15,29 @@
 
 | 入口 | 结果数 | 状态 |
 |---|---:|---|
-| 派对游戏 · 热门新品 | 15 | 正常 |
-| 派对游戏 · 热销 | 118 | 正常 |
-| 欢乐在线合作 · 热门新品 | 27 | 正常 |
-| 欢乐多人 · 热门新品 | 35 | 正常 |
-| 恐怖在线合作 · 热门新品 | 22 | 正常 |
-| 本地多人派对 · 热销 | 27 | 正常 |
-| 派对游戏 · 热门愿望单 | 92 | 正常 |
+| 派对游戏 · 热门新品 | 14 | 正常 |
+| 派对游戏 · 热销 | 114 | 正常 |
+| 欢乐在线合作 · 热门新品 | 32 | 正常 |
+| 欢乐多人 · 热门新品 | 45 | 正常 |
+| 恐怖在线合作 · 热门新品 | 23 | 正常 |
+| 本地多人派对 · 热销 | 33 | 正常 |
+| 派对游戏 · 热门愿望单 | 90 | 正常 |
 | 欢乐在线合作 · 热门愿望单 | 154 | 正常 |
 
 ## 待核验候选
 
+- [同泥玩](https://store.steampowered.com/app/5384040/) · AppID 5384040 · party-top-sellers
+- [ALL PASSENGERS BUCKLE UP](https://store.steampowered.com/app/5604610/) · AppID 5604610 · funny-online-wishlist;party-wishlist
+- [Badassgard](https://store.steampowered.com/app/3415350/) · AppID 3415350 · party-wishlist
+- [CRYO](https://store.steampowered.com/app/2564910/) · AppID 2564910 · horror-online-new
+- [Drawing Impostor - 你画我猜谁是内鬼](https://store.steampowered.com/app/5392070/) · AppID 5392070 · funny-online-wishlist;party-wishlist
+- [Prison Architect](https://store.steampowered.com/app/233450/) · AppID 233450 · funny-multiplayer-new
+- [SCRAP THE GIANT](https://store.steampowered.com/app/5231510/) · AppID 5231510 · funny-online-wishlist
+- [Serious Bigness](https://store.steampowered.com/app/4950640/) · AppID 4950640 · funny-online-wishlist
+- [Stepball](https://store.steampowered.com/app/3810050/) · AppID 3810050 · funny-online-wishlist
+- [STORROR Parkour PRO](https://store.steampowered.com/app/3125250/) · AppID 3125250 · party-top-sellers
+- [Uh Oh Airlines](https://store.steampowered.com/app/3582430/) · AppID 3582430 · party-top-sellers
+- [Vampire Party](https://store.steampowered.com/app/5711280/) · AppID 5711280 · local-party-top;party-top-sellers
 - [不可能的愿望](https://store.steampowered.com/app/5183520/) · AppID 5183520 · funny-online-wishlist
 - [虫虫巴迪](https://store.steampowered.com/app/3374020/) · AppID 3374020 · funny-online-wishlist
 - [打烊超市](https://store.steampowered.com/app/5515960/) · AppID 5515960 · funny-online-wishlist
@@ -61,7 +73,7 @@
 - [霓虹深渊2](https://store.steampowered.com/app/2235200/) · AppID 2235200 · funny-multiplayer-new;funny-online-new
 - [水落石出](https://store.steampowered.com/app/5538810/) · AppID 5538810 · funny-online-wishlist
 - [逃离电诈园区：反诈突围](https://store.steampowered.com/app/3600170/) · AppID 3600170 · funny-online-wishlist
-- [血色铁轨 (Blood Rails)](https://store.steampowered.com/app/5558940/) · AppID 5558940 · party-wishlist
+- [血色铁轨 (Blood Rails)](https://store.steampowered.com/app/5558940/) · AppID 5558940 · party-top-sellers;party-wishlist
 - [AROTA - Tire God](https://store.steampowered.com/app/5011330/) · AppID 5011330 · party-wishlist
 - [Backyard Baseball](https://store.steampowered.com/app/3935020/) · AppID 3935020 · party-top-sellers
 - [Bloons TD 6](https://store.steampowered.com/app/960090/) · AppID 960090 · funny-multiplayer-new;funny-online-new
@@ -81,7 +93,7 @@
 - [Sorted by Christmas](https://store.steampowered.com/app/1225770/) · AppID 1225770 · party-top-sellers
 - [SUPER CRAZY RHYTHM CASTLE](https://store.steampowered.com/app/1812560/) · AppID 1812560 · party-top-sellers
 - [Tandem Together](https://store.steampowered.com/app/5036280/) · AppID 5036280 · funny-online-wishlist
-- [The New Year's School](https://store.steampowered.com/app/4134940/) · AppID 4134940 · party-wishlist
+- [The New Year's School](https://store.steampowered.com/app/4134940/) · AppID 4134940 · party-top-sellers;party-wishlist
 - [Trust No Bunny](https://store.steampowered.com/app/2025660/) · AppID 2025660 · party-top-sellers
 - [UNFIT](https://store.steampowered.com/app/5402540/) · AppID 5402540 · funny-online-wishlist;party-wishlist
 - [东方白泽赛车 - Touhou Sukusuku Racing](https://store.steampowered.com/app/5572500/) · AppID 5572500 · party-top-sellers
@@ -164,19 +176,7 @@
 - [码到成功／马到成功](https://store.steampowered.com/app/4364230/) · AppID 4364230 · party-top-sellers
 - [Alterum](https://store.steampowered.com/app/4424420/) · AppID 4424420 · party-wishlist
 - [Blastlane Racers](https://store.steampowered.com/app/4398020/) · AppID 4398020 · party-top-sellers
-- [Cheap Car Repair](https://store.steampowered.com/app/2904040/) · AppID 2904040 · funny-multiplayer-new
-- [DOOBAK](https://store.steampowered.com/app/4425090/) · AppID 4425090 · funny-online-wishlist;party-wishlist
-- [Doomed Crew](https://store.steampowered.com/app/4119020/) · AppID 4119020 · funny-online-wishlist;party-wishlist
-- [Dragons Ruin Everything](https://store.steampowered.com/app/5257580/) · AppID 5257580 · funny-online-wishlist
-- [Farmed & Dangerous](https://store.steampowered.com/app/4533230/) · AppID 4533230 · funny-online-wishlist
-- [Gun a Rat](https://store.steampowered.com/app/4163660/) · AppID 4163660 · party-top-sellers
-- [Hide & Chick](https://store.steampowered.com/app/1939350/) · AppID 1939350 · party-top-sellers
-- [How They Built the Pyramids](https://store.steampowered.com/app/5458210/) · AppID 5458210 · funny-multiplayer-new;funny-online-new;funny-online-wishlist
-- [INTERVOID](https://store.steampowered.com/app/3985880/) · AppID 3985880 · funny-online-wishlist
-- [MARINES VS GOD](https://store.steampowered.com/app/3209950/) · AppID 3209950 · funny-online-wishlist;party-wishlist
-- [Marked For Mayhem](https://store.steampowered.com/app/2818700/) · AppID 2818700 · party-wishlist
-- [Mayday Airways](https://store.steampowered.com/app/5460910/) · AppID 5460910 · funny-multiplayer-new;funny-online-new;funny-online-wishlist;party-popular-new;party-top-sellers;party-wishlist
 
-另有 512 款，请查看 `data/candidates.tsv`。
+另有 524 款，请查看 `data/candidates.tsv`。
 
 候选只代表需要核验。加入正式清单前，必须从 Steam 或游戏官网确认三人能够共同游玩。
