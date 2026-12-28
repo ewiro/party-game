@@ -1,13 +1,13 @@
 # 派对游戏候选覆盖报告
 
-生成日期：2026-12-21
+生成日期：2026-12-28
 
 ## 汇总
 
 - 正式清单：74 款
-- 本次扫描去重后：369 款
-- 待核验：674 款
-- 本次新发现待核验：12 款
+- 本次扫描去重后：374 款
+- 待核验：682 款
+- 本次新发现待核验：8 款
 - 已排除：0 款
 - 已收录且被发现流程覆盖：45 款
 
@@ -15,17 +15,25 @@
 
 | 入口 | 结果数 | 状态 |
 |---|---:|---|
-| 派对游戏 · 热门新品 | 14 | 正常 |
-| 派对游戏 · 热销 | 114 | 正常 |
-| 欢乐在线合作 · 热门新品 | 32 | 正常 |
-| 欢乐多人 · 热门新品 | 45 | 正常 |
-| 恐怖在线合作 · 热门新品 | 23 | 正常 |
-| 本地多人派对 · 热销 | 33 | 正常 |
+| 派对游戏 · 热门新品 | 15 | 正常 |
+| 派对游戏 · 热销 | 116 | 正常 |
+| 欢乐在线合作 · 热门新品 | 33 | 正常 |
+| 欢乐多人 · 热门新品 | 48 | 正常 |
+| 恐怖在线合作 · 热门新品 | 24 | 正常 |
+| 本地多人派对 · 热销 | 31 | 正常 |
 | 派对游戏 · 热门愿望单 | 90 | 正常 |
-| 欢乐在线合作 · 热门愿望单 | 154 | 正常 |
+| 欢乐在线合作 · 热门愿望单 | 152 | 正常 |
 
 ## 待核验候选
 
+- [普力多 普力兹纳](https://store.steampowered.com/app/3036800/) · AppID 3036800 · party-top-sellers
+- [一笔勾销](https://store.steampowered.com/app/4960800/) · AppID 4960800 · party-top-sellers
+- [Life After End](https://store.steampowered.com/app/1792390/) · AppID 1792390 · party-wishlist
+- [Pigeon Agents](https://store.steampowered.com/app/5538620/) · AppID 5538620 · party-top-sellers
+- [Tontics: Gallery Heist](https://store.steampowered.com/app/5644030/) · AppID 5644030 · party-top-sellers
+- [UNFATED](https://store.steampowered.com/app/4255070/) · AppID 4255070 · party-wishlist
+- [UnsTruck](https://store.steampowered.com/app/5499830/) · AppID 5499830 · party-top-sellers
+- [Werewolf Party](https://store.steampowered.com/app/2920510/) · AppID 2920510 · party-top-sellers
 - [同泥玩](https://store.steampowered.com/app/5384040/) · AppID 5384040 · party-top-sellers
 - [ALL PASSENGERS BUCKLE UP](https://store.steampowered.com/app/5604610/) · AppID 5604610 · funny-online-wishlist;party-wishlist
 - [Badassgard](https://store.steampowered.com/app/3415350/) · AppID 3415350 · party-wishlist
@@ -168,15 +176,7 @@
 - [PHOBOS](https://store.steampowered.com/app/4101750/) · AppID 4101750 · party-top-sellers
 - [Streets of Rogue](https://store.steampowered.com/app/512900/) · AppID 512900 · funny-multiplayer-new;funny-online-new
 - [Stumble Guys](https://store.steampowered.com/app/1677740/) · AppID 1677740 · party-top-sellers
-- [The Yard: Escape from Prison](https://store.steampowered.com/app/4964620/) · AppID 4964620 · party-top-sellers
-- [Winx Club - Moonlight Quest](https://store.steampowered.com/app/5189950/) · AppID 5189950 · party-top-sellers;party-wishlist
-- [地牢矿工](https://store.steampowered.com/app/5088660/) · AppID 5088660 · party-top-sellers
-- [饿狼传说：群狼之城](https://store.steampowered.com/app/2492040/) · AppID 2492040 · funny-multiplayer-new
-- [给我吃一口！](https://store.steampowered.com/app/3305190/) · AppID 3305190 · local-party-top;party-top-sellers;party-wishlist
-- [码到成功／马到成功](https://store.steampowered.com/app/4364230/) · AppID 4364230 · party-top-sellers
-- [Alterum](https://store.steampowered.com/app/4424420/) · AppID 4424420 · party-wishlist
-- [Blastlane Racers](https://store.steampowered.com/app/4398020/) · AppID 4398020 · party-top-sellers
 
-另有 524 款，请查看 `data/candidates.tsv`。
+另有 532 款，请查看 `data/candidates.tsv`。
 
 候选只代表需要核验。加入正式清单前，必须从 Steam 或游戏官网确认三人能够共同游玩。
